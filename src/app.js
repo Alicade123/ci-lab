@@ -21,6 +21,6 @@ function createApp() {
       res.end(JSON.stringify({ error: "Page not found 🙅‍♂️" }));
     }
   });
-}
+
 
 module.exports = { add, createApp };
