@@ -9,3 +9,4 @@
 **Checkpoint:** you saw a red X, found the cause using only the log, and fixed it. Merge the PR once it is green.
 
 **Stretch:** in the repository **Settings > Branches**, add a branch protection rule for `main` that requires the `test` check. Try to merge a failing PR and see GitHub block it.
+![alt text](image.png)
