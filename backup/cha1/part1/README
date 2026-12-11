@@ -1,0 +1,19 @@
+# Challenge 1
+
+## **Checkpoint questions** (write the answers down):
+
+- Which event triggered the run? Which line of the file says so?
+
+> push
+
+- What is the runner, and who owns the machine it ran on?
+
+> Server (Ubuntu in this case), GitHub own the server/Machine and all underlying infrastructures
+
+- What happens to that machine after the job finishes?
+
+> Cleaning up and killing running process
+
+- Where did `github.actor` and `runner.os` come from?
+
+> actor and os come from GitHub itself
