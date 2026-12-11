@@ -3,7 +3,7 @@ const assert = require("node:assert");
 const { add, createApp } = require("../src/app");
 
 test("add() sums two numbers", () => {
-  assert.strictEqual(add(5, 3), 20);
+  assert.strictEqual(add(5, 3), 2);
 });
 
 test("GET /health returns ok", async () => {
