@@ -12,7 +12,7 @@ jobs:
 
     steps:
       - name: Fetch codes onto runner
-        uses: actions/checkout@v4
+        uses:
 
       - name: Set up node
         uses: actions/setup-node@v4
