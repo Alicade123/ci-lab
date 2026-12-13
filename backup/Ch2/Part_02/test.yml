@@ -1,0 +1,13 @@
+name: test
+
+on:
+  pull_request:
+    branches: [main]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Temporary secret mask check
+        run: echo "token is ${{ secrets.DOCKER_TOKEN }}"
