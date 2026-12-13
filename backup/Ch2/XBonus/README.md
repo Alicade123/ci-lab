@@ -1,0 +1,6 @@
+# Bonus challenges
+
+- **Use GitHub's own registry instead of Docker Hub.** Add `permissions: { contents: read, packages: write }` to the `build-and-push` job, log in with `registry: ghcr.io`, `username: ${{ github.actor }}`, `password: ${{ secrets.GITHUB_TOKEN }}`, and tag the image `ghcr.io/${{ github.repository }}:${{ github.sha }}`. No extra account or secrets needed. The `deploy` job needs `packages: read` too.
+- **Add a manual approval gate.** Create an Environment named `production` under **Settings > Environments**, add yourself as a required reviewer, and put `environment: production` on the `deploy` job. The pipeline now pauses before deploying.
+- **Deploy to a real server.** Rent a small VM with Docker installed, add `SERVER_HOST`, `SERVER_USER` and `SERVER_SSH_KEY` secrets, and replace the deploy steps with an SSH step that logs in to Docker Hub on the server, pulls the SHA tag, stops the old container, and starts the new one. Use a dedicated key that can only log in to that server.
+- **Speed up builds** by adding `cache-from: type=gha` and `cache-to: type=gha,mode=max` to the build step, after adding a docker/setup-buildx-action@v3 step before it (the default builder cannot use the GitHub cache).
