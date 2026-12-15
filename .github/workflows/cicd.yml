@@ -14,8 +14,8 @@ on:
     paths-ignore:
       - "**.md" # Skips CI entirely when only Markdown files change
 
-  schedule:
-    - cron: "0 2 * * *" # Automatically runs every night at 2:00 AM UTC
+  # schedule:
+    # - cron: "0 2 * * *" # Automatically runs every night at 2:00 AM UTC
 
   workflow_dispatch: # Manual workflow trigger
 
